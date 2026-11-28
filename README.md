@@ -2,7 +2,7 @@
 
 ## Featured project
 
-### [SBA Loan Default API](https://github.com/hikaru-izumitani/final-project-MLOps) · MLOps final project
+### [SBA Loan Default API]([https://github.com/hikaru-izumitani/final-project-MLOps](https://github.com/hikaru-izumitani/final-project-MLOps/tree/9-3-final-project]) · MLOps final project
 
 [![CI](https://github.com/hikaru-izumitani/final-project-MLOps/actions/workflows/ci.yml/badge.svg)](https://github.com/hikaru-izumitani/final-project-MLOps/actions/workflows/ci.yml)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=hikaru-izumitani_final-project-MLOps&metric=coverage)](https://sonarcloud.io/summary/overall?id=hikaru-izumitani_final-project-MLOps)
