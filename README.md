@@ -10,6 +10,9 @@
 [![Python](https://img.shields.io/python/required-version-toml?tomlFilePath=https://raw.githubusercontent.com/hikaru-izumitani/final-project-MLOps/main/pyproject.toml)](https://github.com/hikaru-izumitani/final-project-MLOps/blob/main/pyproject.toml)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
+https://github.com/user-attachments/assets/b061f9ca-3456-44af-a6f8-745bea0c41d1
+
+
 A production-style inference API that predicts the probability that a U.S. small-business
 (SBA 7(a)) loan is charged off, explains every prediction, and monitors the model for drift.
 
