@@ -4,10 +4,10 @@
 
 ### [SBA Loan Default API](https://github.com/hikaru-izumitani/final-project-MLOps/tree/9-3-final-project) · MLOps final project
 
-[![CI](https://github.com/hikaru-izumitani/final-project-MLOps/actions/workflows/ci.yml/badge.svg?branch=9-3-final-project)](https://github.com/hikaru-izumitani/final-project-MLOps/actions/workflows/ci.yml?query=branch%3A9-3-final-project)
-[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=hikaru-izumitani_final-project-MLOps&metric=coverage&branch=9-3-final-project)](https://sonarcloud.io/summary/overall?id=hikaru-izumitani_final-project-MLOps&branch=9-3-final-project)
-[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=hikaru-izumitani_final-project-MLOps&metric=alert_status&branch=9-3-final-project)](https://sonarcloud.io/summary/overall?id=hikaru-izumitani_final-project-MLOps&branch=9-3-final-project)
-[![Python](https://img.shields.io/python/required-version-toml?tomlFilePath=https://raw.githubusercontent.com/hikaru-izumitani/final-project-MLOps/9-3-final-project/pyproject.toml)](https://github.com/hikaru-izumitani/final-project-MLOps/blob/9-3-final-project/pyproject.toml)
+[![CI](https://github.com/hikaru-izumitani/final-project-MLOps/actions/workflows/ci.yml/badge.svg)](https://github.com/hikaru-izumitani/final-project-MLOps/actions/workflows/ci.yml)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=hikaru-izumitani_final-project-MLOps&metric=coverage)](https://sonarcloud.io/summary/overall?id=hikaru-izumitani_final-project-MLOps)
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=hikaru-izumitani_final-project-MLOps&metric=alert_status)](https://sonarcloud.io/summary/overall?id=hikaru-izumitani_final-project-MLOps)
+[![Python](https://img.shields.io/python/required-version-toml?tomlFilePath=https://raw.githubusercontent.com/hikaru-izumitani/final-project-MLOps/main/pyproject.toml)](https://github.com/hikaru-izumitani/final-project-MLOps/blob/main/pyproject.toml)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
 A production-style inference API that predicts the probability that a U.S. small-business
